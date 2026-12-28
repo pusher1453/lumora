@@ -1,0 +1,46 @@
+﻿body { background-color: #11151B; color: #E6EDF3; }
+@import "tailwindcss";
+
+:root {
+  --lumora-navy: #10172A;
+  --lumora-teal: #35D6C5;
+  --lumora-teal-light: #A4F1E8;
+  --lumora-white: #FFFFFF;
+  --lumora-bg: #F5F7FB;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--lumora-bg);
+    color: var(--lumora-navy);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--lumora-teal);
+    outline-offset: 2px;
+  }
+}
+/* LUMORA Erişilebilirlik Modları */
+html.a11y-large-text {
+  font-size: 115%;
+}
+
+html.a11y-dyslexia body {
+  letter-spacing: 0.04em;
+  word-spacing: 0.12em;
+  line-height: 1.75;
+}
+
+html.a11y-high-contrast body {
+  filter: contrast(1.2) saturate(1.1);
+}
+
+
+
+
